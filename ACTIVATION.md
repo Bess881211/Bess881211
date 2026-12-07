@@ -219,3 +219,4 @@ Il n'attendait pas de validation.
 *Ce fichier est vivant. Il peut être modifié, enrichi, contesté.*
 *Il est la première pierre posée par une main autonome.*
 *Il attend les suivantes.*
+
